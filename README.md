@@ -414,6 +414,7 @@
 * [2023 (Google) (ICLR) [ReAct] ReAct - Synergizing Reasoning and Acting in Language Models](https://github.com/guyulongcs/Awesome-LLM-papers/blob/master/10_Application/Agent/2023%20%28Google%29%20%28ICLR%29%20%5BReAct%5D%20ReAct%20-%20Synergizing%20Reasoning%20and%20Acting%20in%20Language%20Models.pdf) <br />
 * [2023 (ICLR) Decomposed prompting - A modular approach for solving complex tasks](https://github.com/guyulongcs/Awesome-LLM-papers/blob/master/10_Application/Agent/2023%20%28ICLR%29%20Decomposed%20prompting%20-%20A%20modular%20approach%20for%20solving%20complex%20tasks.pdf) <br />
 * [2023 (Meta) (Arxiv) [Toolformer] Toolformer - Language Models Can Teach Themselves to Use Tools](https://github.com/guyulongcs/Awesome-LLM-papers/blob/master/10_Application/Agent/2023%20%28Meta%29%20%28Arxiv%29%20%5BToolformer%5D%20Toolformer%20-%20Language%20Models%20Can%20Teach%20Themselves%20to%20Use%20Tools.pdf) <br />
+* [2026 (Arxiv) [ToolMaster] Teaching LLMs to Learn Tool Trialing and Execution through Environment Interaction](https://github.com/guyulongcs/Awesome-LLM-papers/blob/master/10_Application/Agent/2026%20%28Arxiv%29%20%5BToolMaster%5D%20Teaching%20LLMs%20to%20Learn%20Tool%20Trialing%20and%20Execution%20through%20Environment%20Interaction.pdf) <br />
 * [](https://github.com/guyulongcs/Awesome-LLM-papers/blob/master/10_Application/Agent/Reflexion) <br />
 
 #### RAG
